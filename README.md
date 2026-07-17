@@ -10,7 +10,7 @@ Welcome to my resume repository. Depending on your team's current technical need
 ### 1. AI/ML & MLOps Engineering Track
 *Focuses on production-grade systems, agentic LLM architectures, FastMCP, and end-to-end MLOps lifecycles.*
 * 📄 **[View Interactive ML Resume](./AI_ML_ENGINEER_RESUME.md)**
-* ⬇️ **[Download PDF Version](./Isaac_Adebayo_Resume_AIML.pdf?raw=true)**
+* ⬇️ **[Download PDF Version](./Isaac_Adebayo_Resume_AIML.pdf)**
 
 ### 2. Data Science & Predictive Analytics Track
 *Focuses on business/social impact, rigorous statistical validation, fraud modeling, and forecasting.*
