@@ -38,7 +38,7 @@ AI/ML Engineer who ships end-to-end, production-grade systems—from data ingest
 
 ### Apple & NYSE LSTM Stock Forecaster — Full MLOps Stack
 * **Stack:** PyTorch · LSTM · MLflow · DVC · yfinance · FastAPI · React · Docker
-* Delivered near-index-level forecasting signal by predicting NYSE closes at R² = 0.998 (RMSE ≈ $8) with a Lasso-scaled pipeline and R² up to 0.99 on Apple OHLCV using a two-layer LSTM with 4-fold TimeSeriesSplit.
+* Delivered near-index-level forecasting signal by predicting NYSE closes at R² = 0.71 (RMSE ≈ $8) with a Lasso-scaled pipeline and R² up to 0.99 on Apple OHLCV using a two-layer LSTM with 4-fold TimeSeriesSplit.
 * Enabled fully auditable experimentation by engineering RSI and EMA features and tracking every Dense vs. LSTM run in MLflow (hyperparameters, MAE/RMSE/R², artifacts).
 * Guaranteed reproducibility and production serving via DVC dual GCS + Google Drive remotes, a FastAPI backend, React dashboard, and Dockerized Hugging Face Space.
 
