@@ -84,4 +84,6 @@ AI/ML Engineer who ships end-to-end, production-grade systems—from data ingest
 ## RESEARCH & PUBLICATIONS
 * Adebayo, I. (2026). *RAG Hallucination in LLM Chatbots: Chunking Strategies, Coherence Score, and Fallback Rate as Evaluation Metrics.* M.Sc. Capstone Thesis, Meharry Medical College.
 * Adebayo, I. (2025). *Predictive Modeling of Global Life Expectancy (2001–2019): XGBoost and Gradient Boosting Analysis.* MSDS 580.
+*	Adebayo, I. (2025). Bias Detection in Clinical NLP: Gradient Boosting vs. Logistic Regression. MSDS 560.![Uploading image.png…]()
 
+---
