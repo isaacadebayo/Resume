@@ -51,15 +51,15 @@ AI/ML Engineer who ships end-to-end, production-grade systems—from data ingest
 
 ### Ad-Click Prediction Engine — CTR Optimization   
 * **Stack:** Scikit-learn · XGBoost · MLflow
-●	Sharpened audience targeting and return on ad spend by predicting ad clicks at 96–97% accuracy (macro F1 0.96–0.97) across dual models.
-●	Enabled reproducible comparison and one-click rollback by logging all runs and artifacts to MLflow.
+*	Sharpened audience targeting and return on ad spend by predicting ad clicks at 96–97% accuracy (macro F1 0.96–0.97) across dual models.
+*	Enabled reproducible comparison and one-click rollback by logging all runs and artifacts to MLflow.
 
 
 ### MLOps & Experiment Tracking — Reproducible ML with MLflow + GenAI Tracing   
 * **Stack:** MLflow · ngrok · OpenAI · Keras · Scikit-learn
-●	Eliminated the “it works on my machine” problem by managing the end-to-end ML lifecycle in MLflow — logging hyperparameters (learning rate, batch size, dropout) and metrics (RMSE, accuracy, loss) so every run is versioned and exactly reproducible.
-●	Brought the same observability to LLMs with MLflow GenAI tracing, capturing tokens, inputs, and outputs across prompt chains to debug and cost-track RAG and agentic pipelines.
-●	Made experiment dashboards shareable in real time by exposing the local MLflow tracking server through an ngrok tunnel secured with a header/auth file, with OpenAI-to-MLflow autologging streaming traces straight from Colab.
+*	Eliminated the “it works on my machine” problem by managing the end-to-end ML lifecycle in MLflow — logging hyperparameters (learning rate, batch size, dropout) and metrics (RMSE, accuracy, loss) so every run is versioned and exactly reproducible.
+*	Brought the same observability to LLMs with MLflow GenAI tracing, capturing tokens, inputs, and outputs across prompt chains to debug and cost-track RAG and agentic pipelines.
+*	Made experiment dashboards shareable in real time by exposing the local MLflow tracking server through an ngrok tunnel secured with a header/auth file, with OpenAI-to-MLflow autologging streaming traces straight from Colab.
 
 
 ---
