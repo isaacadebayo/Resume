@@ -21,63 +21,67 @@ Data Scientist who leads with outcomes: dollars saved, sales driven, and time re
 
 ## DATA SCIENCE PROJECTS — QUANTIFIED IMPACT
 
-### Real-Time Transaction Fraud Detector — Hybrid XGBoost + Graph Neural Network
+### Transaction Fraud Detection — Hybrid XGBoost + Graph Neural Network
 * **Stack:** XGBoost · PyTorch Geometric · Optuna · FastAPI · Docker
-* Protected revenue and cut manual-review cost by detecting fraud at 0.994 ROC-AUC across 56,962 transactions, catching 90%+ of fraudulent activity.
-* Prevented wrongful blocking of genuine customers and shrank review queues by tuning the fraud-recall vs. false-decline balance with accuracy held at ~1.00.
-* Gave the business metrics it could trust by removing temporal and scaling data leakage that had inflated results before deployment.
+*	Evaluated fraud detection frameworks on a dataset of 56,962 transactions, configuring an Optuna-tuned model to isolate a 0.994 ROC-AUC and successfully flag 90%+ of true anomalies.
+*	Tuned decision thresholds to optimize the fraud-recall vs. false-positive trade-off curve, building a framework designed to protect merchant revenue and lower manual review-queue overhead.
+*	Established high-fidelity validation data states by stripping out hidden temporal and data-scaling leakage patterns prior to test phases.
 
 
 ### Financial & Personal-Assistant Chatbots — Saving Consultation Time
 * **Stack:** LangChain · LangGraph · OpenAI · Gradio · GCS · Whisper · edge-tts
-* Replaced slow phone consultations with instant self-service and freed staff for higher-value work by building RAG financial and personal-assistant chatbots that answer from 100+ ingested documents (CSV, PDF, TXT) in plain language.
-* Gave the chatbot memory and safe tool access by adding a memory agent that persists context across turns and standardizing external data-tool calls over the Model Context Protocol (MCP), so it recalls prior queries and pulls live data reliably.
-* Made the assistant accessible hands-free and to non-technical users by adding voice input (Whisper) and speech output.
+*	Designed an automated RAG document parser processing 100+ mixed data assets (CSV, PDF, TXT) to accurately extract and stream plain-language answers, targeting a reduction in manual consultation bottlenecks.
+*	Implemented persistent data continuity using an agentic memory network paired with the Model Context Protocol (MCP) to standardize external tool execution workflows.
+*	Integrated hands-free accessibility layers using Whisper voice-to-text processing and native speech output channel.
 
 
 ### Customer Behavior Segmentation — Sharper Targeting & Risk Scoring   
 * **Stack:** K-Means · DBSCAN · PCA
-* Enabled sharper marketing targeting and smarter credit decisions by segmenting credit-card customers into behavioral clusters via K-Means / DBSCAN with PCA.
+*	Formulated customer profiling strategies by transforming large credit-card behavioral profiles through PCA and clustering algorithms to inform smarter marketing targeting and credit risk decisions.
 
 
 ### Retail Demand Forecasting — Reducing Overstock & Driving    
 * **Stack:** LSTM · Gradient Boosting · Feature Selection
-* Reduced overstock waste and optimized store staffing by forecasting weekly sales to within ~11% error (LSTM MAPE 0.106) and R² = 0.90 (Gradient Boosting) using a Keras LSTM and Gradient Boosting.
-* Made forecasts simpler for planners to trust by using VIF-based feature selection to remove multicollinearity and benchmarking RF, GB, Linear, and LSTM models under MLflow.
+*	Built time-series models forecasting historical Walmart weekly sales data to within ~11% error margins (MAPE: 0.106) and an R² of 0.90 utilizing a Keras LSTM and Gradient Boosting, demonstrating a capability to optimize store staffing and mitigate overstock waste.
+*	Optimized computational efficiency and model readability by applying VIF-based feature selection to filter out cross-correlated feature strings.
 
 
 ### Ad-Click Prediction — Driving Sales & Ad ROI   
 * **Stack:** · XGBoost · Scikit-learn
-* Lifted click-through and return on ad spend by predicting ad clicks at 96–97% accuracy (macro F1 0.96–0.97), concentrating spend on high-intent users.
+* Developed a binary classification architecture predicting click-through rates with a macro F1-score of 0.96–0.97, offering potential to maximize return on ad spend by concentrating spend on high-intent users.
+
 
 
 ### MLOps & Experiment Tracking — Reproducible ML with MLflow + GenAI Tracing   
 * **Stack:** MLflow · ngrok · OpenAI · Keras · Scikit-learn
-*	Replaced “it works on my machine” guesswork with full reproducibility by tracking the end-to-end model lifecycle in MLflow — hyperparameters (learning rate) and metrics (RMSE, accuracy, loss) logged for every run so results stay auditable and repeatable.
-*	Extended tracking to GenAI with MLflow LLM tracing of tokens, inputs, and outputs across prompt chains, giving clear visibility into chatbot cost and behavior.
-*	Made results shareable with stakeholders instantly by tunneling the MLflow dashboard through ngrok (secured with a header/auth file) with OpenAI-to-MLflow autologging streamed from Colab.
+*	Standardized workspace reproducibility by logging the end-to-end model development cycle (hyperparameters, loss curves, test metrics) into centralized MLflow environments.
+*	Implemented LLM tracing strategies under MLflow to track prompt-chain dependencies, system latency, and API execution token allocations.
+*	Shared responsive experiment dashboards in real-time by establishing a secure ngrok authorization tunnel directly out of isolated execution nodes.
 
 ## SOCIAL & HEALTHCARE IMPACT
 
 
 ### Global Longevity Analysis (2001–2019) — Guiding Public-Health Priorities  
 * **Stack:** MLflow · Keras · Scikit-learn
-* Helped investigate public-health funding toward life-extending interventions by modeling life expectancy across 180+ countries at R² = 0.94 and pinpointing undernourishment and sanitation as top drivers.
+*	Analyzed macro public health data across 180+ nations (R² = 0.94), identifying nutritional access and sanitation indices to show how predictive analytics can help direct public-health funding.
 
 ### Breast Cancer Screening Support — Earlier Detection    
 * **Stack:** MLflow · Keras · Scikit-learn ·Ensemble Models · 10-fold Cross-Validation
-* Supported earlier, more consistent screening where early detection saves lives by achieving up to 98% accuracy and 89% mean accuracy across 10-fold CV.
+*	Developed an ensemble model pipeline achieving up to 98% accuracy (89% mean accuracy across 10-fold CV) to support objective, variance-controlled screening environments where early detection is vital.
+
+### Diabetes Risk Prediction — Preventive Screening   
+* **Stack:** Ensemble Models · Cross-Validation · Keras · Scikit-learn
+*	Engineered a clinical risk prediction model yielding a 71% mean cross-validated accuracy rating to help flag at-risk patients for preventive care before complications develop.
 
 ---
 
 ## EXPERIENCE
 
-### Data Science Technical Lead  — Graduate Research 
+### Graduate Researcher & Data Scientist 
 **Meharry Medical College — School of Applied Computational Science** | *Aug 2024 – May 2026*
-* Framed every result as business value — cost avoided, sales influenced, time saved, lives touched — across finance, retail, and healthcare predictive models.
-*	Made the numbers trustworthy for decision-makers by enforcing rigorous validation (cross-validation, leakage removal, honest CV reporting).
-* Communicated findings clearly through dashboards, visualizations, and a published capstone thesis; supported coursework in predictive modeling, NLP, and research ethics.
-
+*	Translated complex data anomalies into actionable pipeline metrics across financial, retail, and public health predictive datasets.
+*	Maintained strict validation integrity standards through structured cross-validation, feature leakage audits, and honest metrics reporting.
+*	Built interactive analytics dashboards, visualized multi-dimensional trends, and completed a data-driven master's capstone thesis.
 
 ---
 
