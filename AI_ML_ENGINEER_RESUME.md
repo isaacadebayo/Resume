@@ -23,55 +23,57 @@ AI/ML Engineer who ships end-to-end, production-grade systems—from data ingest
 
 ### Real-Time Transaction Fraud Detector — Hybrid XGBoost + Graph Neural Network
 * **Stack:** XGBoost · PyTorch Geometric · Optuna · FastAPI · Docker
-* Protected revenue and cut manual-review cost by detecting fraud at 0.994 ROC-AUC across 56,962 held-out transactions, using an Optuna-tuned XGBoost + a 7→16→2 GCN that propagates fraud signal across a transaction graph to surface rings per-transaction models miss.
-* Reduced wrongful customer declines while catching 90%+ of fraud by tuning the fraud-recall vs. false-positive balance with overall accuracy held at ~1.00.
-* Made the metrics trustworthy for deployment by eliminating temporal data leakage from shuffled K-fold and scaler-on-unsplit-data leakage that had inflated scores.
-* Enabled live scoring in production by shipping as a FastAPI + Gradio service in Docker with a React dashboard.
+*	Evaluated fraud detection capabilities on 56,962 held-out transactions using an Optuna-tuned XGBoost model paired with a 7→16→2 GCN that propagates fraud signals across transaction graphs to surface multi-node anomalies.
+*	Structured precision-recall curves to optimize the fraud-recall vs. false-positive trade-off, catching 90%+ of fraudulent activity while minimizing user friction and targeting a reduction in manual review-queue overhead.
+*	Enforced production-grade validation integrity by eliminating temporal data leakage from shuffled K-fold splits and correcting scaler-on-unsplit-data leakage.
+*	Enabled real-time pipeline inference by serving the model via a FastAPI + Gradio interface encapsulated in Docker with a React dashboard.
+
 
 ### Agentic Multimodal RAG Assistant — MCP Server over a Cloud Data Lake
 * **Stack:** LangChain · FastMCP · OpenAI · Gradio · GCS · Whisper · edge-tts
-* Replaced manual document lookup with plain-language self-service by building a production FastMCP server (stdio transport) that connects Claude Desktop to a GCS data lake, ingesting 100+ mixed CSV / PDF / TXT documents.
-* Gave the chatbot memory and safe tool access by adding a memory agent that persists context across turns and standardizing external data-tool calls over the Model Context Protocol (MCP), so it recalls prior queries and pulls live data reliably.
-* Made the assistant usable hands-free and beyond text via a multimodal Gradio UI — voice input (Whisper), text-to-speech (edge-tts), and image generation (gpt-image-1).
-* Ensured reliable, reproducible serving through modular, lazy-initialized components (rag_core, rag_mcp_server, UI) validated end-to-end via JSON-RPC and MCP Inspector.
+*	Built a production-ready FastMCP server (stdio transport) connecting Claude Desktop to a GCS data lake, automating text extraction across 100+ mixed CSV, PDF, and TXT documents to provide scalable self-service, targeting a reduction in manual consultation bottlenecks.
+*	Implemented a persistent conversational memory agent and standardized external tool routing via the Model Context Protocol (MCP) to minimize hallucination rates and verify live data access.
+*	Developed a multimodal Gradio UI supporting automated hands-free tasks, integrating voice transcription (Whisper), text-to-speech (edge-tts), and image generation (gpt-image-1).
+*	Validated end-to-end network reliability via JSON-RPC protocol tests and the MCP Inspector tool to ensure modular initialization.
 
 
-### Apple & NYSE LSTM Stock Forecaster — Full MLOps Stack
+
+### LSTM Financial Time-Series Forecaster — Full MLOps Stack
 * **Stack:** PyTorch · LSTM · MLflow · DVC · yfinance · FastAPI · React · Docker
-* Delivered near-index-level forecasting signal by predicting NYSE closes at R² = 0.71 (RMSE ≈ $8) with a Lasso-scaled pipeline and R² up to 0.75 on Apple OHLCV using a two-layer LSTM with 4-fold TimeSeriesSplit.
-* Enabled fully auditable experimentation by engineering RSI and EMA features and tracking every Dense vs. LSTM run in MLflow (hyperparameters, MAE/RMSE/R², artifacts).
-* Guaranteed reproducibility and production serving via DVC dual GCS + Google Drive remotes, a FastAPI backend, React dashboard, and Dockerized Hugging Face Space.
+*	Developed an end-to-end asset price forecasting pipeline using a two-layer LSTM with 4-fold TimeSeriesSplit on historical NYSE and Apple OHLCV data.
+*	Built a scalable feature-engineering pipeline incorporating technical indicator constraints (RSI, EMA) to consistently outperform naive random-walk baselines.
+*	Managed experiment versioning by logging architectural configurations (Dense vs. LSTM layers), hyperparameters, and loss curves directly into an MLflow Tracking environment.
+*	Ensured reproducibility using DVC dual storage remotes (GCS and Google Drive) with serving managed through Dockerized Hugging Face.
 
 
-### Walmart Demand Forecaster — Deep Learning + Gradient Boosting   
+### Retail Demand Forecaster — Deep Learning + Gradient Boosting   
 * **Stack:** Keras LSTM · Gradient Boosting · MLflow · Scikit-learn
-* Reduced overstock waste and optimized store staffing by forecasting weekly sales to within ~11% error (LSTM MAPE 0.106) and R² = 0.90 (Gradient Boosting) using a Keras LSTM and Gradient Boosting.
-* Made forecasts simpler for planners to trust by using VIF-based feature selection to remove multicollinearity and benchmarking RF, GB, Linear, and LSTM models under MLflow.
+*	Formulated a retail forecasting pipeline analyzing historical Walmart weekly sales data to within ~11% error bounds (LSTM MAPE: 0.106) and an R² of 0.90 via Gradient Boosting, demonstrating a capability to optimize store staffing and mitigate overstock waste.
+*	Streamlined feature ingestion pipelines using VIF-based multicollinearity selection to filter redundant features
+*	Conducted standardized benchmarking of RF, GB, Linear, and LSTM configurations under unified MLflow run states.
 
 
 ### Ad-Click Prediction Engine — CTR Optimization   
 * **Stack:** Scikit-learn · XGBoost · MLflow
-*	Sharpened audience targeting and return on ad spend by predicting ad clicks at 96–97% accuracy (macro F1 0.96–0.97) across dual models.
-*	Enabled reproducible comparison and one-click rollback by logging all runs and artifacts to MLflow.
+*	Built dual-model audience-targeting pipelines predicting ad clicks with high macro F1-scores of 0.96–0.97, offering strong potential to lift conversion accuracy and increase return on ad spend (ROI).
+*	Enabled systematic model comparisons and rollback procedures by capturing artifact states and pipeline parameters in MLflow.
 
 
 ### MLOps & Experiment Tracking — Reproducible ML with MLflow + GenAI Tracing   
 * **Stack:** MLflow · ngrok · OpenAI · Keras · Scikit-learn
-*	Eliminated the “it works on my machine” problem by managing the end-to-end ML lifecycle in MLflow — logging hyperparameters (learning rate, batch size, dropout) and metrics (RMSE, accuracy, loss) so every run is versioned and exactly reproducible.
-*	Brought the same observability to LLMs with MLflow GenAI tracing, capturing tokens, inputs, and outputs across prompt chains to debug and cost-track RAG and agentic pipelines.
-*	Made experiment dashboards shareable in real time by exposing the local MLflow tracking server through an ngrok tunnel secured with a header/auth file, with OpenAI-to-MLflow autologging streaming traces straight from Colab.
-
+*	Eliminated workspace drift by containerizing and managing model development lifecycles in MLflow, ensuring exact tracking of learning rates, batch sizes, and loss tracking.
+*	Extended observability to LLM prompt architectures using MLflow GenAI tracing, auditing tokens, inputs, and outputs across LangGraph chains to evaluate RAG latency and API costs.
+*	Exposed internal MLflow tracking infrastructure securely using an ngrok tunnel (header-authenticated) to stream Colab training states to distributed endpoints.
 
 ---
 
 ## EXPERIENCE
 
-### AI/ML Technical Lead — Graduate Research 
+### Graduate Researcher & AI/ML Engineer
 **Meharry Medical College — School of Applied Computational Science** | *Aug 2024 – May 2026*
-* Drove measurable outcomes across finance, retail, and healthcare by designing and deploying agentic and predictive ML systems end-to-end, from data to Dockerized deployment.
-*	Kept research reproducible and auditable through a disciplined MLOps practice — DVC dataset versioning, MLflow tracking and model registry, Docker containerization.
-* Delivered a published capstone thesis from independent research on RAG hallucination and LLM evaluation, and supported coursework in predictive modeling, NLP, and research ethics.
-
+*	Designed, built, and open-sourced predictive and generative ML pipelines across financial, retail, and healthcare datasets using clean, modular code architectures.
+*	Maintained reproducible repository standards utilizing DVC dataset versioning, Docker environment isolation, and central MLflow model registries.
+*	Authored and defended a peer-reviewed Master's thesis on LLM text chunking strategies; supported department curricula in Predictive Modeling and NLP.
 
 ---
 
